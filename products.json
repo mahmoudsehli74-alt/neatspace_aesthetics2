@@ -1,0 +1,54 @@
+[
+  {
+    "id": "decor-101",
+    "title": "Minimalist Ambient Sunset Projection Lamp",
+    "niche": "NeatSpace Aesthetics",
+    "category": "Ambient Lighting",
+    "price": "$22.50",
+    "rating": "4.9",
+    "reviews_count": 512,
+    "image": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=1200&q=80",
+    "affiliate_url": "https://s.click.aliexpress.com/e/example_decor",
+    "description": "Create a warm, dreamy atmosphere in any bedroom or studio space. Features 16 adjustable ambient light modes and a 180-degree rotatable head that paints golden-hour gradients across your walls — the Pinterest-famous glow, without a full room redesign.",
+    "is_featured": true
+  },
+  {
+    "id": "decor-214",
+    "title": "Terracotta Line Art Canvas Trio",
+    "niche": "NeatSpace Aesthetics",
+    "category": "Wall Art & Accents",
+    "price": "$31.80",
+    "rating": "4.8",
+    "reviews_count": 268,
+    "image": "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=1200&q=80",
+    "affiliate_url": "https://s.click.aliexpress.com/e/example_wallart",
+    "description": "Three gallery-wrapped canvases in dusty rose, clay, and warm stone. Soft abstract linework that reads as custom art from across the room and still looks considered up close. Ready to hang — no frames, no fuss.",
+    "is_featured": true
+  },
+  {
+    "id": "decor-328",
+    "title": "Organic Stoneware Vase Set",
+    "niche": "NeatSpace Aesthetics",
+    "category": "Table & Shelf Decor",
+    "price": "$27.40",
+    "rating": "4.7",
+    "reviews_count": 194,
+    "image": "https://images.unsplash.com/photo-1578500494198-246f612d3b3d?auto=format&fit=crop&w=1200&q=80",
+    "affiliate_url": "https://s.click.aliexpress.com/e/example_vases",
+    "description": "A pair of hand-glazed stoneware vessels with irregular, collected silhouettes. Style with a single dried stem or leave them empty as sculptural shelf art. Matte cream and terracotta finishes that layer beautifully with wood and linen.",
+    "is_featured": false
+  },
+  {
+    "id": "decor-442",
+    "title": "Cloudsoft Linen Throw in Warm Sand",
+    "niche": "NeatSpace Aesthetics",
+    "category": "Cozy Textiles",
+    "price": "$39.90",
+    "rating": "4.9",
+    "reviews_count": 421,
+    "image": "https://images.unsplash.com/photo-1615874959474-d609969a20ed?auto=format&fit=crop&w=1200&q=80",
+    "affiliate_url": "https://s.click.aliexpress.com/e/example_textiles",
+    "description": "Washed European-feel linen that rumples just right. Drape it over a reading chair or the foot of the bed for instant lived-in warmth. Breathable, pre-softened, and photographed beautifully in natural light.",
+    "is_featured": false
+  }
+]
